@@ -3,7 +3,9 @@
 This is an AI-powered chatbot that answers questions about my career, skills, and experience using my resume.
 
 ## 🚀 Live Demo
-[Hugging Face Link Here]
+“I built an AI that answers questions about my career and skills 🤖
+Try it here: [https://huggingface.co/spaces/AntonyIrudayaraj/ai-resume-chatbot]”
+
 
 ## 🛠️ Tech Stack
 - Python
